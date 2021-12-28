@@ -12,14 +12,16 @@ Is Connected |24 ms | 28 ms | 23 ms | 47 ms | 149 ms | 2 sec 399 ms
 ## Results Of Python Project:
 Results | 1000Nodes | 10000Nodes | 100000Nodes
  --- |--- |--- |---
-Center | -- | timeout | timeout 
+Center | more than 40 min | timeout | timeout 
 Shortest Path | 13.216 sec| 264.381 sec | more than 813.913 sec
 TSP | -- | -- | --
 Is Connected | 0.011 sec | 0.364 sec | 7.181 sec
+Load | 0.024 sec | 0.280 sec | 8.164 sec
+Save | 0.153 sec | 1.264 sec | 33.414 sec
 
 
-These tests were run on this Dell computer:
-Intel (R) Core (TM) i5-1035G1 CPU @ 1.00GHz 1.19GHz processor
+These tests were run on this HP computer:
+Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz   1.50 GHz
 
 RAM installed 8.00 GB (7.77 GB usable)
 
