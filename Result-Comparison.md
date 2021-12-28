@@ -12,10 +12,10 @@ Is Connected |24 ms | 28 ms | 23 ms | 47 ms | 149 ms | 2 sec 399 ms
 ## Results Of Python Project:
 Results | 1000Nodes | 10000Nodes | 100000Nodes
  --- |--- |--- |---
-Center | 1 sec 865 ms	| 17 min 27 sec | --
+Center | -- | -- | --
 Shortest Path | 13.216 sec| 264.381 sec | more than 813.913 sec
-TSP | 1 sec 802 ms | 16 min 18 sec | up then 1 h 10 min
-Is Connected | 47 ms | 149 ms | 2 sec 399 ms
+TSP | -- | -- | --
+Is Connected | 0.011 sec | 0.364 sec | 7.181 sec
 
 
 These tests were run on this Dell computer:
