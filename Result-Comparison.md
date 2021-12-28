@@ -12,7 +12,7 @@ Is Connected |24 ms | 28 ms | 23 ms | 47 ms | 149 ms | 2 sec 399 ms
 ## Results Of Python Project:
 Results | 1000Nodes | 10000Nodes | 100000Nodes
  --- |--- |--- |---
-Center | -- | -- | --
+Center | -- | timeout | timeout 
 Shortest Path | 13.216 sec| 264.381 sec | more than 813.913 sec
 TSP | -- | -- | --
 Is Connected | 0.011 sec | 0.364 sec | 7.181 sec
