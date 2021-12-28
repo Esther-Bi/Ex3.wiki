@@ -1,5 +1,3 @@
-shortest 1000 - 13.216s
-
 ## Results Of Java Project:
 Results | G1 | G2 | G3 | 1000Nodes | 10000Nodes | 100000Nodes
 --- | --- | --- | --- |--- |--- |---
