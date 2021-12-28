@@ -18,10 +18,8 @@ Load | 0.024 sec | 0.280 sec | 8.164 sec
 Save | 0.153 sec | 1.264 sec | 33.414 sec
 
 
-These tests were run on this HP computer:
-שם מכשיר	LAPTOP-EKMRS3O8 <br>
-מעבד	Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz   1.50 GHz <br>
-RAM מותקן	‏‏‎16.0 GB ‏(‏‏‎15.8 GB ניתנים לשימוש) <br>
-מזהה מכשיר	D83A02BE-2CBC-4B79-A6BD-A14FCA318A12 <br>
-מזהה מוצר	00325-96387-21451-AAOEM <br>
-סוג מערכת	מערכת הפעלה של 64 סיביות, מעבד מבוסס x64 <br>
+These tests were run on this HP computer:<br>
+* Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz   1.50 GHz <br>
+* RAM installed	‏‏‎16.0 GB ‏(‏‏‎15.8 GB usable) <br>
+* Device ID	D83A02BE-2CBC-4B79-A6BD-A14FCA318A12 <br>
+* System type 64-bit operating system, x64-based processor<br>
