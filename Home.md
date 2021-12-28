@@ -1,1 +1,1 @@
-Welcome to the Ex3 wiki!
+## Check out the wiki pages to learn more about our project (:
