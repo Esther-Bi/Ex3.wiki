@@ -21,10 +21,10 @@ Save | 0.153 sec | 1.264 sec | 33.414 sec
 
 
 These tests were run on this HP computer:
-Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz   1.50 GHz
-
-RAM installed 8.00 GB (7.77 GB usable)
-
-Device ID C8ACC7EC-1375-4A50-89CC-136E1BE19FC1
-
-System type 64-bit operating system, x64-based processor
+שם מכשיר	LAPTOP-EKMRS3O8
+מעבד	Intel(R) Core(TM) i7-1065G7 CPU @ 1.30GHz   1.50 GHz
+RAM מותקן	‏‏‎16.0 GB ‏(‏‏‎15.8 GB ניתנים לשימוש)
+מזהה מכשיר	D83A02BE-2CBC-4B79-A6BD-A14FCA318A12
+מזהה מוצר	00325-96387-21451-AAOEM
+סוג מערכת	מערכת הפעלה של 64 סיביות, מעבד מבוסס x64
+עט ומגע	אין קלט עט או קלט מגע הזמינים עבור צג זה
