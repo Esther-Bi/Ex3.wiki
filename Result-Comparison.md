@@ -14,7 +14,7 @@ Results | 1000Nodes | 10000Nodes | 100000Nodes
  --- |--- |--- |---
 Center | more than 40 min | timeout | timeout 
 Shortest Path | 13.216 sec| 264.381 sec | more than 813.913 sec
-TSP | -- | -- | --
+TSP | 27.349 sec | 262.535 sec | more than 15 min
 Is Connected | 0.011 sec | 0.364 sec | 7.181 sec
 Load | 0.024 sec | 0.280 sec | 8.164 sec
 Save | 0.153 sec | 1.264 sec | 33.414 sec
